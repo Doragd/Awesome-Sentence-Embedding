@@ -152,6 +152,8 @@ You can search by model name (alias) to find the corresponding paper in the [Rel
 Tips:
 - 【Conf】Titile【Alias of the paper, etc.】
 ```
+- 【ACL2025】 Don't Reinvent the Wheel: Efficient Instruction-Following Text Embedding based on Guided Space Transformation 【GSTransform】[paper](https://arxiv.org/abs/2505.24754)
+- 【ICLR2025】 A General Framework for Producing Interpretable Semantic Text Embeddings 【CQG-MBQA】[paper](https://arxiv.org/abs/2410.03435)
 - 【ICLR2023 withdrawn】 RankCSE: Unsupervised Sentence Representations Learning via Learning to Rank 【RankCSE】[paper](https://openreview.net/pdf?id=y_sZyxuuFh3)
 - 【ICLR2023 withdrawn】 Ranking-Enhanced Unsupervised Sentence Representation Learning 【RankEncoder】[paper](https://openreview.net/pdf?id=g77JafrHWyy)
 - 【ICLR2023 withdrawn】 Learning to Perturb for Contrastive Learning of Unsupervised Sentence Representations 【L2P-CSR】[paper](https://openreview.net/pdf?id=gZYbGIpFYpA)
@@ -212,6 +214,9 @@ Tips:
 
 ### Others Track of Sentence Embeddings
 
+- 【ICML2026】 Position: Text Embeddings Should Capture Implicit Semantics, Not Just Surface Meaning 【Position】[paper](https://arxiv.org/abs/2506.08354)
+- 【Arxiv2025】 One Swallow Does Not Make a Summer: Understanding Semantic Structures in Embedding Spaces 【SAFARI】[paper](https://arxiv.org/abs/2512.00852)
+- 【ACL2025】 PRISM: A Framework for Producing Interpretable Political Bias Embeddings with Political-Aware Cross-Encoder 【PRISM】[paper](https://arxiv.org/abs/2505.24646)
 - 【ACL2022】 Compressing Sentence Representation for Semantic Retrieval via Homomorphic Projective Distillation
 - 【NAACL2022】 Learning Dialogue Representations from Consecutive Utterances
 - 【NAACL2022】 On the Effectiveness of Sentence Encoding for Intent Detection Meta-Learning
